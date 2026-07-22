@@ -1,0 +1,398 @@
+{
+  "project": "BetterVia",
+  "repo_url": "https://github.com/JiGuroLGC/BetterVia",
+  "latest_version": "2.1.0",
+  "latest_release_date": "2026-07-11",
+  "releases": [
+    {
+      "version": "2.1.0",
+      "date": "2026-07-11",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260711_2.1.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "750.5KB",
+      "downloads": 2131,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "从 Via 1.2.0 版本切换到正式版 1.2.1"
+        },
+        {
+          "type": "新增",
+          "content": "新增老板手势功能，完美伪装，安心摸鱼"
+        },
+        {
+          "type": "新增",
+          "content": "新增随机标识功能，防止追踪"
+        },
+        {
+          "type": "优化",
+          "content": "优化网络源，提升远程维护性"
+        },
+        {
+          "type": "修复",
+          "content": "修复脚本仓库、用户沙箱的 Bug"
+        },
+        {
+          "type": "优化",
+          "content": "优化动画和 UI，增强用户体验"
+        }
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-07-04",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260704_2.0.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "734.5KB",
+      "downloads": 2294,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "添加 Via 7.2.0 版本本地支持"
+        },
+        {
+          "type": "优化",
+          "content": "更换 jsDelivr 源至自建 Vercel 源，加快资源访问更新速度"
+        },
+        {
+          "type": "新增",
+          "content": "新增用户沙箱功能，保护隐私"
+        },
+        {
+          "type": "新增",
+          "content": "新增在线预览功能，可实时在线预览 Word、Excel、PDF、PPT 等类型文件"
+        },
+        {
+          "type": "优化",
+          "content": "优化 UI 样式和响应"
+        },
+        {
+          "type": "修复",
+          "content": "修复一些细微 Bug，增强用户体验"
+        }
+      ]
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-04-12",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260412_1.9.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "698.5KB",
+      "downloads": 8863,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "添加 Via 7.1.0 版本本地支持"
+        },
+        {
+          "type": "优化",
+          "content": "更换 Gitee 源至 jsDelivr 源"
+        },
+        {
+          "type": "优化",
+          "content": "修改主对话框布局"
+        },
+        {
+          "type": "新增",
+          "content": "新增视频播放相关功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增远程公告功能"
+        },
+        {
+          "type": "修复",
+          "content": "修复若干错误"
+        }
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-04-01",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260401_1.8.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "682.5KB",
+      "downloads": 3363,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "添加多版本支持和网络同步功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增启动执行功能"
+        },
+        {
+          "type": "修复",
+          "content": "重构主题更换逻辑，修复有关主题的 Bug"
+        },
+        {
+          "type": "新增",
+          "content": "新增抓取 URL Scheme 功能"
+        },
+        {
+          "type": "优化",
+          "content": "新增美化提示功能，更贴近 Via 风格"
+        },
+        {
+          "type": "优化",
+          "content": "美化 UI 细节，体验更流畅"
+        }
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-02-22",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260222_1.7.0",
+      "support_via": "V7.0.0",
+      "apk_size": "602.2KB",
+      "downloads": 2751,
+      "note": "从该版本起，正式版转移至 Windows 端开发和编译",
+      "changes": [
+        {
+          "type": "优化",
+          "content": "增强对新机型的适配能力"
+        },
+        {
+          "type": "新增",
+          "content": "新增隐私锁功能，保护用户隐私"
+        },
+        {
+          "type": "新增",
+          "content": "新增黑夜模式（九阴）、白天模式（重阳）及其切换功能"
+        },
+        {
+          "type": "优化",
+          "content": "美化 UI 细节，体验更流畅"
+        },
+        {
+          "type": "修复",
+          "content": "修复若干 Bug，去除不必要的逻辑"
+        },
+        {
+          "type": "其他",
+          "content": "从该版本起，正式版转移至 Windows 端开发和编译"
+        }
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-02-13",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260213_1.6.0",
+      "support_via": "V7.0.0",
+      "apk_size": "614.9KB",
+      "downloads": 2064,
+      "changes": [
+        {
+          "type": "适配",
+          "content": "转移支持至 Via 7.0.0 版本"
+        },
+        {
+          "type": "修复",
+          "content": "修复因权限问题导致的检查错误"
+        },
+        {
+          "type": "新增",
+          "content": "新增存储管理功能"
+        },
+        {
+          "type": "新增",
+          "content": "正式引入莫奈时刻，对流程进一步优化"
+        },
+        {
+          "type": "修复",
+          "content": "修复 Bug，增强用户体验"
+        }
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-02-08",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260208_1.5.0",
+      "support_via": "V6.9.0",
+      "apk_size": "610.9KB",
+      "downloads": 1604,
+      "changes": [
+        {
+          "type": "修复",
+          "content": "修复移植系统上的检查错误"
+        },
+        {
+          "type": "新增",
+          "content": "新增屏蔽菜单栏功能，可在任意网页屏蔽长按菜单"
+        },
+        {
+          "type": "新增",
+          "content": "新增开发者模式，便于日志输出"
+        },
+        {
+          "type": "新增",
+          "content": "新增莫奈时刻功能，通过改包实现莫奈取色"
+        },
+        {
+          "type": "优化",
+          "content": "优化模块运行逻辑，极大提高字符串获取效率"
+        },
+        {
+          "type": "优化",
+          "content": "新增多处动画和细节优化"
+        }
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-01-11",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260111_1.4.0",
+      "support_via": "V6.9.0",
+      "apk_size": "410.8KB",
+      "downloads": 2904,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "新增多包名支持，适配更多 Via 版本"
+        },
+        {
+          "type": "修复",
+          "content": "进一步修复某些机型崩溃问题，添加错误代码支持"
+        },
+        {
+          "type": "新增",
+          "content": "新增禁用 CustomTabs 功能"
+        },
+        {
+          "type": "新增",
+          "content": "Cookie 管理器新增全选按钮"
+        },
+        {
+          "type": "优化",
+          "content": "简化复杂逻辑，增强用户体验"
+        },
+        {
+          "type": "修复",
+          "content": "修复点击模块按钮无反应等问题"
+        }
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-01-01",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260101_1.3.0",
+      "support_via": "V6.9.0",
+      "apk_size": "554.1KB",
+      "downloads": 2153,
+      "note": "新年快乐！打开关于界面有彩蛋",
+      "changes": [
+        {
+          "type": "适配",
+          "content": "支持 Via 新版 6.9.0，添加版本检查"
+        },
+        {
+          "type": "修复",
+          "content": "进一步修复某些机型崩溃问题"
+        },
+        {
+          "type": "新增",
+          "content": "新增下载分享功能和拾穗收集界面"
+        },
+        {
+          "type": "优化",
+          "content": "更新 Cookie 管理器 UI，新增域名视图"
+        },
+        {
+          "type": "移除",
+          "content": "移除部分不必要功能，增强用户体验"
+        },
+        {
+          "type": "其他",
+          "content": "新年快乐！打开关于界面有彩蛋"
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2025-12-02",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20251202_1.2.0",
+      "support_via": "V6.8.0",
+      "apk_size": "498.1KB",
+      "downloads": 2610,
+      "changes": [
+        {
+          "type": "修复",
+          "content": "修复某些机型崩溃问题"
+        },
+        {
+          "type": "新增",
+          "content": "新增 Cookie 管理器和资源界面美化"
+        },
+        {
+          "type": "新增",
+          "content": "添加 Via 内部更新检测功能"
+        },
+        {
+          "type": "优化",
+          "content": "完善主页主题、脚本仓库、广告规则等功能"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2025-11-16",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20251116_1.1.0",
+      "support_via": "V6.6.0",
+      "apk_size": "402.1KB",
+      "downloads": 1258,
+      "changes": [
+        {
+          "type": "新增",
+          "content": "绕过白名单限制"
+        },
+        {
+          "type": "新增",
+          "content": "超级隐身模式"
+        },
+        {
+          "type": "新增",
+          "content": "截图防护"
+        },
+        {
+          "type": "新增",
+          "content": "护眼模式"
+        },
+        {
+          "type": "新增",
+          "content": "组件屏蔽"
+        },
+        {
+          "type": "新增",
+          "content": "一键切换主题"
+        }
+      ]
+    }
+  ],
+  "type_labels": {
+    "新增": {
+      "color": "#10b981",
+      "bg": "#d1fae5"
+    },
+    "修复": {
+      "color": "#ef4444",
+      "bg": "#fee2e2"
+    },
+    "优化": {
+      "color": "#3b82f6",
+      "bg": "#dbeafe"
+    },
+    "适配": {
+      "color": "#8b5cf6",
+      "bg": "#ede9fe"
+    },
+    "移除": {
+      "color": "#f59e0b",
+      "bg": "#fef3c7"
+    },
+    "其他": {
+      "color": "#6b7280",
+      "bg": "#f3f4f6"
+    }
+  }
+}
