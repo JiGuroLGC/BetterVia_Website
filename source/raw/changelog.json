@@ -1,9 +1,203 @@
 {
   "project": "BetterVia",
   "repo_url": "https://github.com/JiGuroLGC/BetterVia",
-  "latest_version": "2.1.0",
-  "latest_release_date": "2026-07-11",
+  "latest_version": "2.5.0",
+  "latest_release_date": "2026-12-13",
   "releases": [
+    {
+      "version": "2.5.0",
+      "date": "2026-12-13",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20261213_2.5.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "1.5MB",
+      "downloads": 0,
+      "changes": [
+        {
+          "type": "适配",
+          "content": "添加 Via 7.6.1 版本本地支持"
+        },
+        {
+          "type": "优化",
+          "content": "大幅重构底层代码"
+        },
+        {
+          "type": "优化",
+          "content": "优化现代悬浮效果"
+        },
+        {
+          "type": "新增",
+          "content": "添加了模块入口图标"
+        },
+        {
+          "type": "修复",
+          "content": "修复了数个问题"
+        },
+        {
+          "type": "优化",
+          "content": "增强用户使用体验"
+        }
+      ]
+    },
+    {
+      "version": "2.4.0",
+      "date": "2026-11-29",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20261129_2.4.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "1.5MB",
+      "downloads": 0,
+      "changes": [
+        {
+          "type": "适配",
+          "content": "添加 Via 7.5.0 版本本地支持"
+        },
+        {
+          "type": "新增",
+          "content": "新增现代悬浮功能"
+        },
+        {
+          "type": "新增",
+          "content": "适配新版主题应用逻辑"
+        },
+        {
+          "type": "优化",
+          "content": "优化了部分代码结构"
+        },
+        {
+          "type": "修复",
+          "content": "修复了数个问题"
+        },
+        {
+          "type": "优化",
+          "content": "增强用户使用体验"
+        }
+      ]
+    },
+    {
+      "version": "2.3.0",
+      "date": "2026-11-14",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20261114_2.3.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "1.3MB",
+      "downloads": 0,
+      "changes": [
+        {
+          "type": "适配",
+          "content": "添加 Via 7.4.1 版本本地支持"
+        },
+        {
+          "type": "新增",
+          "content": "新增列表搜索功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增定时刷新功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增长按菜单始终向下展开功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增信息界面"
+        },
+        {
+          "type": "优化",
+          "content": "拓宽解除白名单限制工作面"
+        },
+        {
+          "type": "优化",
+          "content": "重构 Cookie 管理器，大幅提高性能"
+        },
+        {
+          "type": "优化",
+          "content": "重构多种功能代码，降低卡顿掉帧"
+        },
+        {
+          "type": "新增",
+          "content": "一些界面适配新 UI"
+        },
+        {
+          "type": "优化",
+          "content": "支持接入 Via 最新版设置项搜索"
+        },
+        {
+          "type": "优化",
+          "content": "优化页面动画适配"
+        },
+        {
+          "type": "修复",
+          "content": "修复了数个问题"
+        }
+      ]
+    },
+    {
+      "version": "2.2.1",
+      "date": "2026-08-25",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260825_2.2.1",
+      "support_via": "V6.6.0+",
+      "apk_size": "1.3MB",
+      "downloads": 0,
+      "changes": [
+        {
+          "type": "修复",
+          "content": "紧急修复上版本中的一个严重错误"
+        }
+      ]
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-08-24",
+      "tag_url": "https://github.com/JiGuroLGC/BetterVia/releases/tag/20260824_2.2.0",
+      "support_via": "V6.6.0+",
+      "apk_size": "1.3MB",
+      "downloads": 0,
+      "changes": [
+        {
+          "type": "优化",
+          "content": "完全重构大部分 UI ，高仿 Via 风格"
+        },
+        {
+          "type": "优化",
+          "content": "完全重构基础动画，增强使用体验"
+        },
+        {
+          "type": "适配",
+          "content": "添加 Via 7.3.3 版本本地支持"
+        },
+        {
+          "type": "新增",
+          "content": "新增屏蔽聚焦地址栏功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增网址纠错增强功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增完美退出功能"
+        },
+        {
+          "type": "新增",
+          "content": "新增同步时间机制"
+        },
+        {
+          "type": "新增",
+          "content": "新增关于卡片和条目"
+        },
+        {
+          "type": "优化",
+          "content": "优化网络源连接频次"
+        },
+        {
+          "type": "修复",
+          "content": "修复了若干问题"
+        },
+        {
+          "type": "其他",
+          "content": "官方 Telegram 群组已创建，快来加入吧！"
+        }
+      ]
+    },
     {
       "version": "2.1.0",
       "date": "2026-07-11",
